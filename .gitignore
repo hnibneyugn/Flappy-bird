@@ -112,3 +112,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local refactor backups; keep the verified submission package in Git.
+/Backups/
+!/Exports/FlappyBird.unitypackage

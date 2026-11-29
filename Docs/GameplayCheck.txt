@@ -1,0 +1,1 @@
+PASS: 36 checks: 20 gameplay/replay/tilt checks; ground stays still at start, moves only during play, stops at game over and replay; full viewport, background/ground coverage and rendered edges at 9:16, 1:1 and 16:9.
